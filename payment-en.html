@@ -9,7 +9,7 @@
   <title>Consultation payment | Yuliia Shyrokun</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <style>
     :root { --pay-purple:#2c1e45; --pay-lavender:#9d84c9; --pay-cream:#f7f2f9; --pay-ink:#35313a; }
@@ -48,7 +48,25 @@
     /* Match the main website typography and full-width header/footer */
     html, body { margin:0; width:100%; max-width:100%; }
     body, body * { font-family:"Montserrat",Arial,sans-serif; }
-    .pay-brand, .pay-main h1, .pay-intro, .pay-card h2 { font-family:"Montserrat",Arial,sans-serif; }
+    
+    .site-header .wordmark, .site-footer .wordmark {
+      font-family:"Cormorant Garamond",Georgia,serif;
+      font-size:29px;
+      font-weight:400;
+      line-height:1;
+    }
+    .pay-main h1 {
+      font-family:"Cormorant Garamond",Georgia,serif;
+      font-weight:300;
+      letter-spacing:.025em;
+      line-height:1.02;
+      text-transform:uppercase;
+    }
+    .pay-intro {
+      font-family:"Cormorant Garamond",Georgia,serif;
+      font-weight:400;
+      line-height:1.2;
+    }
     .site-header, .site-footer { width:100%; max-width:none; margin:0; box-sizing:border-box; }
     .site-header { left:0; right:0; }
     .pay-card { min-width:0; }
@@ -58,6 +76,7 @@
       overflow-wrap:anywhere; word-break:normal; line-height:1.5;
     }
     @media (max-width:760px) {
+      .site-header .wordmark, .site-footer .wordmark { font-size:25px; }
       .site-header { padding-left:20px; padding-right:20px; }
       .pay-main { width:calc(100% - 32px); }
     }
